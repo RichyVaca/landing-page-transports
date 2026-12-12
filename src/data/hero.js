@@ -3,7 +3,7 @@ export const heroContent = {
   eyebrow: "Transporte de carga · Colima",
   brand: "Transportes MORVAC",
   title: "Movemos tu carga con seguridad y puntualidad",
-  lead: "Soluciones de transporte para carga plana, góndola, aceite y proyectos especiales. Cobertura en Jalisco, Michoacán, Puebla y Tlaxcala.",
+  lead: "Soluciones de transporte para carga plana, góndola, aceite y proyectos especiales. Cobertura en toda la república mexicana.",
   trust: [
     { id: "seguridad", icon: "shield-halved", label: "Manejo seguro de carga" },
     { id: "flota", icon: "truck-fast", label: "Flota disponible" },
@@ -16,8 +16,8 @@ export const trustStrip = [
   {
     id: "cobertura",
     icon: "route",
-    title: "Cobertura regional",
-    text: "Jalisco, Michoacán, Puebla y Tlaxcala.",
+    title: "Cobertura nacional",
+    text: "En toda la república mexicana.",
   },
   {
     id: "unidades",

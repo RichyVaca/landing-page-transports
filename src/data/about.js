@@ -14,7 +14,7 @@ export const aboutContent = {
       id: "vision",
       icon: "eye",
       title: "Visión",
-      text: "Ser el aliado logístico de referencia en el occidente y centro del país, reconocido por la confiabilidad de nuestros servicios.",
+      text: "Ser el aliado logístico de referencia en toda la república mexicana, reconocido por la confiabilidad de nuestros servicios.",
     },
     {
       id: "valores",

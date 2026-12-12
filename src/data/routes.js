@@ -1,26 +1,11 @@
-// Contenido provisional: confirmar cobertura y ciudades con el cliente.
+// Contenido provisional: confirmar cobertura con el cliente.
 export const routeGroups = [
   {
-    id: "jalisco",
-    state: "Jalisco",
-    cities: ["Guadalajara", "Zapopan", "Cd. Guzmán"],
-  },
-  {
-    id: "michoacan",
-    state: "Michoacán",
-    cities: ["Morelia", "Lázaro Cárdenas", "Mi Ranchito"],
-  },
-  {
-    id: "puebla",
-    state: "Puebla",
-    cities: ["Puebla"],
-  },
-  {
-    id: "tlaxcala",
-    state: "Tlaxcala",
-    cities: ["Tlaxcala"],
+    id: "nacional",
+    state: "República Mexicana",
+    cities: ["Cobertura en toda la república"],
   },
 ];
 
 export const routeNote =
-  "Cobertura en expansión. Si tu destino no aparece, podemos cotizar una ruta especial.";
+  "Cobertura en toda la república mexicana. Si tu destino no aparece, podemos cotizar una ruta especial.";
